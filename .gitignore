@@ -1,0 +1,18 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+state/
+avatars/
+.DS_Store
+*.log
+
+# Local-only artifacts (not part of submission)
+test_run/
+TEST_PLAN.md
+TEST_REPORT.md
+ADVANCED_TEST_PLAN.md
+ADVANCED_TEST_REPORT.md
+TECH_DESIGN.md
+job.md
